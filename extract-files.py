@@ -36,6 +36,11 @@ lib_fixups: lib_fixups_user_type = {
 
 blob_fixups: blob_fixups_user_type = {
     (
+        'system_ext/lib64/libmtk_vt_service.so'
+        'system_ext/lib64/libsink-mtk.so',
+    ): blob_fixup()
+        .add_needed('libgui_shim.so'),
+    (
         'system_ext/priv-app/ImsService/ImsService.apk'
     ): blob_fixup()
         .apktool_patch('ims-patches'),
