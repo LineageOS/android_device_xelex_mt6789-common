@@ -163,7 +163,8 @@ $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 PRODUCT_PACKAGES += \
     CarrierConfigOverlayTarget \
     FrameworksResOverlayTarget \
-    LineageSDKResTarget
+    LineageSDKResTarget \
+    NcmTetheringOverlay
 
 DEVICE_PACKAGE_OVERLAYS += \
     $(LOCAL_PATH)/overlay-lineage
