@@ -244,8 +244,6 @@ vendor/lib64/libjpeg-alpha-oal_vendor.so
 vendor/lib64/libjpeg-alpha_vendor.so
 
 # Connectivity
-vendor/bin/wmt_launcher
-vendor/bin/wmt_loader
 vendor/etc/init/init.bt_drv.rc
 vendor/etc/init/init.connfem.rc
 vendor/etc/init/init.fmradio_drv.rc
