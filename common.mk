@@ -81,6 +81,10 @@ $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth-service.mediatek
 
+# Connectivity
+PRODUCT_PACKAGES += \
+    wmt_loader
+
 # Device settings
 PRODUCT_PACKAGES += \
     DeviceSettings
