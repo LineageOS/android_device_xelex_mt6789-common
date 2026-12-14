@@ -80,6 +80,10 @@ $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth-service.mediatek
 
+# Connectivity
+PRODUCT_PACKAGES += \
+    wmt_loader
+
 # Dynamic Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 PRODUCT_BUILD_SUPER_PARTITION := true
