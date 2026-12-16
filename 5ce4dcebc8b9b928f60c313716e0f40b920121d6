@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47bb4ae1_4f956142",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-16T03:39:49Z",
+      "side": 1,
+      "message": "To be merged along with the kernel changes to build with default clang (i.e., 22.0.2) on 24.0",
+      "revId": "5ce4dcebc8b9b928f60c313716e0f40b920121d6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
