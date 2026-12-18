@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="keyboard_settings"
+    android:title="@string/keyboard_settings_title">
+
+    <PreferenceCategory
+        android:key="navigation_mode"
+        android:title="@string/navigation_mode_title" />
+</PreferenceScreen>

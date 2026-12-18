@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Sysfs node that switches the keyboard navigation mode. A path
+         segment containing * matches the first entry of that directory
+         with the same pattern, for nodes below an unstable inputN. -->
+    <string name="config_navigationModeNode" translatable="false"></string>
+
+    <!-- Supported navigation modes, out of dpad, touch, cursor and scroll.
+         The first entry is the default. -->
+    <string-array name="config_navigationModes" translatable="false" />
+
+    <!-- Values written to the node for each entry of config_navigationModes -->
+    <string-array name="config_navigationModeValues" translatable="false" />
+</resources>
