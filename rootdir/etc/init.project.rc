@@ -74,3 +74,6 @@ on property:sys.boot_completed=1
     write /sys/kernel/tracing/instances/mmstat/buffer_size_kb 16
     write /sys/kernel/tracing/instances/mmstat/events/mmstat/enable 1
     write /sys/kernel/tracing/instances/mmstat/tracing_on 1
+
+on property:vendor.touch.double_tap_to_wake=*
+    write /sys/devices/platform/soc/11e00000.i2c/i2c-0/0-0067/synaptics_dsx.0/wake_gesture ${vendor.touch.double_tap_to_wake}
