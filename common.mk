@@ -55,6 +55,7 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     audio.r_submix.default \
+    audio.usb.default \
     libaudiofoundation.vendor \
     libbluetooth_audio_session \
     libalsautils \
