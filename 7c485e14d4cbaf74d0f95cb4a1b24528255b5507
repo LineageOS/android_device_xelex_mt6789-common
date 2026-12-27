@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8daf92a_443de057",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-27T22:48:57Z",
+      "side": 1,
+      "message": "I would like to know some stuff you just changed\n\n- Where do the per-OPP currents and the display/Wi-Fi/radio values come from? Please add the source to the commit message.\n- The stray . is inside \u003cdevice\u003e, so the old file was still well-formed XML. Please reword that part.\n\nDoing the -1 coz of the second reason only",
+      "revId": "7c485e14d4cbaf74d0f95cb4a1b24528255b5507",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
