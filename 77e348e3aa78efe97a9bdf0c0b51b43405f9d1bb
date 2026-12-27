@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d686604_1f7a0403",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-27T05:04:42Z",
+      "side": 1,
+      "message": "QoL chain that was working fine on Q25, P26 can be checked and merged if found all good",
+      "revId": "77e348e3aa78efe97a9bdf0c0b51b43405f9d1bb",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
