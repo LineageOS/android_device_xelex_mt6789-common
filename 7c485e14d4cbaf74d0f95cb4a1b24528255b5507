@@ -33,6 +33,24 @@
       "message": "As for the functionality, it does the job",
       "revId": "7c485e14d4cbaf74d0f95cb4a1b24528255b5507",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4583e24_a5c23aac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39157
+      },
+      "writtenOn": "2026-12-28T09:21:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a8daf92a_443de057",
+      "revId": "7c485e14d4cbaf74d0f95cb4a1b24528255b5507",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
