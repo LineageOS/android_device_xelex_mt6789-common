@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "baa01cba_fbfbd24c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-28T03:30:47Z",
+      "side": 1,
+      "message": "Works fine on Q25 well, even though attestation does fail and Integrity is a myth",
+      "revId": "0dd8728c6e7d0daeac67fec7f981c62a830567aa",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
