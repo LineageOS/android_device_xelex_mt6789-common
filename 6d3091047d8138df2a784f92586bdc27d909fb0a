@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d4b752d_522a4680",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-28T10:50:58Z",
+      "side": 1,
+      "message": "I can understand the use of AI for doing the commit which is fine, but story-like descriptions are something i\u0027m not a fan of, unless its too complex, which here is not even a case, will reword the commit, and also please while replying, dont use AI, its a disrespectful one",
+      "revId": "6d3091047d8138df2a784f92586bdc27d909fb0a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
