@@ -132,7 +132,8 @@ blob_fixups: blob_fixups_user_type = {
         'system_ext/lib64/libsink-mtk.so',
     ): blob_fixup()
         .fix_soname()
-        .add_needed('libaudioclient_shim.so'),
+        .add_needed('libaudioclient_shim.so')
+        .add_needed('libstagefright_surface_utils.so'),
     (
         'vendor/bin/hw/android.hardware.security.keymint-service.trustkernel'
     ): blob_fixup()
