@@ -5,7 +5,8 @@
 -->
 <resources>
     <!-- Keyboard setting strings -->
-    <string name="keyboard_settings_title" translatable="true">Touch keyboard</string>
+    <string name="keyboard_settings_title" translatable="true">Keyboard navigation</string>
+    <string name="keyboard_settings_summary" translatable="true">Choose what swiping on the keyboard does</string>
 
     <string name="navigation_mode_title" translatable="true">Navigation Mode</string>
     <string name="navigation_mode_off_title" translatable="true">Off</string>
