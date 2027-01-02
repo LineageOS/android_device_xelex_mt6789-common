@@ -9,7 +9,7 @@
          with the same pattern, for nodes below an unstable inputN. -->
     <string name="config_navigationModeNode" translatable="false"></string>
 
-    <!-- Supported navigation modes, out of dpad, touch, cursor and scroll.
+    <!-- Supported navigation modes, out of off, dpad, touch, cursor and scroll.
          The first entry is the default. -->
     <string-array name="config_navigationModes" translatable="false" />
 

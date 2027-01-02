@@ -8,6 +8,7 @@ package org.lineageos.settings.device.keyboard;
 import org.lineageos.settings.device.R;
 
 public enum NavigationMode {
+    OFF("off", R.string.navigation_mode_off_title, R.string.navigation_mode_off_summary),
     DPAD("dpad", R.string.navigation_mode_dpad_title, R.string.navigation_mode_dpad_summary),
     TOUCH("touch", R.string.navigation_mode_touch_title, R.string.navigation_mode_touch_summary),
     CURSOR("cursor", R.string.navigation_mode_cursor_title,

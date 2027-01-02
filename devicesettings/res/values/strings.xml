@@ -8,6 +8,8 @@
     <string name="keyboard_settings_title" translatable="true">Touch keyboard</string>
 
     <string name="navigation_mode_title" translatable="true">Navigation Mode</string>
+    <string name="navigation_mode_off_title" translatable="true">Off</string>
+    <string name="navigation_mode_off_summary" translatable="true">Ignore touches and swipes</string>
     <string name="navigation_mode_dpad_title" translatable="true">DPAD Mode</string>
     <string name="navigation_mode_dpad_summary" translatable="true">Move cursor, Select items</string>
     <string name="navigation_mode_touch_title" translatable="true">Touch Input Mode</string>
